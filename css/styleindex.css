@@ -1,0 +1,256 @@
+
+/* ===== RESET + GLOBAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    color: #222;
+
+    /* Sticky footer layout */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main { flex: 1; }
+
+/* ===== HEADER ===== */
+.header {
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #000;
+    background: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo img {
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #000;
+}
+
+.nav a { 
+    overflow: hidden;
+    display: block;
+}  
+
+
+.dark-toggle {
+    padding: 6px 12px;
+    border: 2px solid #000;
+    background: #fff;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* ===== HEADINGS ===== */
+h1 {
+    text-align: center;
+    margin: 25px 10px;
+    font-size: 1.9em;
+}
+
+.section-title {
+    text-align: center;
+    margin: 20px 0 10px;
+}
+
+/* ===== INTRO PARAGRAPHS ===== */
+.intro {
+    text-align: center;
+    margin: 10px 20px;
+    line-height: 1.55;
+    font-size: 1.05em;
+}
+
+/* ===== CAROUSEL ===== */
+.hero { padding: 0 15px 20px; }
+
+.carousel {
+    position: relative;
+    max-width: 700px;
+    margin: 0 auto;
+    border: 2px solid #000;
+    background: #fff;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.carousel img {
+    width: 100%;
+    display: none;
+}
+
+.carousel img.active {
+    display: block;
+}
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #fff;
+    border: 2px solid #000;
+    padding: 7px 12px;
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+
+.carousel-btn.prev { left: 10px; }
+.carousel-btn.next { right: 10px; }
+
+/* ===== GALLERY ===== */
+.gallery-section { padding: 15px; }
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+figure {
+    background: #fff;
+    border: 2px solid #000;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+figure img {
+    width: 100%;
+    border-radius: 6px;
+    border: 5px solid #1d72ff;
+}
+
+figcaption {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+/* ===== TEXT SECTION ===== */
+.text-section {
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 0 15px 25px;
+    line-height: 1.6;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 12px;
+    font-weight: bold;
+    background: #fff;
+    border-top: 2px solid #000;
+}
+
+/* ===== BACK TO TOP BUTTON ===== */
+#backToTop {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #ffffff;
+    border: 2px solid #000;
+    padding: 10px 12px;
+    cursor: pointer;
+    border-radius: 50%;
+    display: none;
+}
+
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 10px;
+    background: #000;
+    color: #fff;
+    padding: 8px;
+    z-index: 200;
+}
+.skip-link:focus { top: 10px; }
+
+
+/* ===== TABLET ≥ 772px ===== */
+@media screen and (min-width: 772px) {
+
+    .grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .nav a {
+        display : inline-block;
+        margin-left: 15px;
+        text-decoration: none;
+        color: #222;
+        font-weight: bold;
+    }
+
+    .nav a:hover {
+        text-decoration: underline;
+    }
+
+}
+
+/* ===== DESKTOP ≥ 992px ===== */
+@media screen and (min-width: 992px) {
+
+    .grid {
+        max-width: 900px;
+        margin: 0 auto;
+    }
+
+}
+
+/* ===== REDUCED MOTION ===== */
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+}
+
+/* ===== DARK MODE ===== */
+body.dark-mode {
+    background: #111;
+    color: #eee;
+}
+#darkToggle {
+    background-color: #fff;
+    color: #000000;
+    border-color: #555;
+    display: inline-block;
+    margin-left: 60vw;
+}
+
+body.dark-mode .header,
+body.dark-mode footer,
+body.dark-mode figure,
+body.dark-mode .carousel {
+    background: #222;
+    border-color: #000;
+}
+
+body.dark-mode nav a {
+    color: #eee;
+}
+
+body.dark-mode figure img { border-color: #ffd700; }
+body.dark-mode figcaption { color: #ffd700; }
+
+body.dark-mode .carousel-btn,
+body.dark-mode .dark-toggle,
+body.dark-mode #backToTop {
+    background: #333;
+    color: #fff;
+}

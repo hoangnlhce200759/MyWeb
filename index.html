@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Moments – Home</title>
+    <link rel="stylesheet" href="css/styleindex.css">
+    <script src="js/script.js"></script>
+</head>
+
+<body>
+
+<a href="#mainContent" class="skip-link">Skip to Main Content</a>
+
+<header class="header" role="banner">
+    <div class="logo">
+        <img src="img/6.jpg" alt="Website logo">
+    </div>
+
+    <button id="darkToggle" class="dark-toggle" aria-pressed="false">
+        Dark mode
+    </button>
+
+    <nav class="nav" role="navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main id="mainContent">
+
+<section id="top">
+    <h1>Beautiful Travel Moments</h1>
+
+    <p class="intro">
+        Welcome to my travel gallery. This site is designed to be responsive and accessible.
+    </p>
+
+    <p class="intro">
+        Scroll down to view featured photos, the full gallery, and learn more about this project.
+    </p>
+</section>
+
+<!-- CAROUSEL -->
+<section class="hero" aria-label="Featured travel photos">
+    <h2 class="section-title">Featured Photos</h2>
+
+    <div class="carousel" id="carousel">
+        <img src="img/1.jpg" alt="Featured photo 1" class="active">
+        <img src="img/2.jpg" alt="Featured photo 2">
+        <img src="img/3.jpg" alt="Featured photo 3">
+
+        <button class="carousel-btn prev" aria-label="Previous image">&#10094;</button>
+        <button class="carousel-btn next" aria-label="Next image">&#10095;</button>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="text-section">
+    <h2 class="section-title">About This Project</h2>
+    <p>
+        This website was created as part of a final project.  
+        Key features include:
+    </p>
+
+    <ul>
+        <li>Responsive layout (mobile, tablet, desktop)</li>
+        <li>JavaScript carousel</li>
+        <li>Dark mode</li>
+        <li>Back-to-top button</li>
+        <li>Semantic HTML + ARIA roles</li>
+    </ul>
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2024 Travel Moments. All rights reserved.</p>
+</footer>
+
+<button id="backToTop" aria-label="Back to top">▲</button>
+
+</body>
+</html>
